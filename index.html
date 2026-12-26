@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conoce Valeria Eventos y nuestros espacios para celebraciones, bodas, XV años y fiestas. Explora Quinta Valeria y Salón Petite.">
+  <meta name="theme-color" content="#0d0d0d">
+  <title>Valeria Eventos | Salones para eventos sociales</title>
+  <link rel="icon" href="iconvale.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+  <script src="render.js" defer></script>
+
+  <style>
+    .solo-lectores {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .salto-contenido {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      z-index: 1000;
+      padding: 10px 14px;
+      color: #0d0d0d;
+      background: #e6c978;
+      border-radius: 6px;
+      transform: translateY(-160%);
+    }
+
+    .salto-contenido:focus {
+      transform: translateY(0);
+    }
+
+    .barra-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .barra-top .redes {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-left: auto;
+    }
+
+    .barra-top .red-facebook,
+    .barra-top .red-whatsapp {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      position: static;
+      text-decoration: none;
+    }
+
+    .barra-top .red-facebook img,
+    .barra-top .red-whatsapp img {
+      display: block;
+      width: 32px;
+      height: 32px;
+      object-fit: contain;
+    }
+
+    .barra-top .numero {
+      white-space: nowrap;
+    }
+
+    @media (max-width: 600px) {
+      .barra-top {
+        justify-content: center;
+      }
+
+      .barra-top .redes {
+        justify-content: center;
+        margin-left: 0;
+        gap: 12px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <a class="salto-contenido" href="#contenido-principal">
+    Saltar al contenido principal
+  </a>
+
+  <!-- BARRA SUPERIOR -->
+  <div class="barra-top">
+    <span class="contacto">Contáctanos</span>
+
+    <nav class="redes" aria-label="Navegación, redes sociales y contacto">
+
+      <a class="ver-salones" href="#salones" aria-label="Ver nuestros salones">
+        <span>Ver salones</span>
+        <i aria-hidden="true">&#8964;</i>
+      </a>
+
+      <a
+        class="red-facebook"
+        href="https://www.facebook.com/profile.php?id=100075742610922"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Visitar Valeria Eventos en Facebook"
+      >
+        <img src="face.png" alt="" width="32" height="32">
+      </a>
+
+      <a
+        class="red-whatsapp"
+        href="https://wa.me/52XXXXXXXXXX?text=Hola%2C%20me%20interesa%20un%20sal%C3%B3n%20de%20Valeria%20Eventos"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Contactar a Valeria Eventos por WhatsApp"
+      >
+        <img src="whats.png" alt="" width="32" height="32">
+        <span class="numero">81 0000 0000</span>
+      </a>
+
+    </nav>
+  </div>
+
+  <!-- ENCABEZADO Y LOGOTIPO -->
+  <header class="franja-logo">
+    <p class="bienvenidos">Bienvenidos a</p>
+
+    <h1 class="solo-lectores">
+      Valeria Eventos: salones para eventos sociales
+    </h1>
+
+    <a href="terminos.html" aria-label="Consultar términos y condiciones">
+      <img
+        src="valeriaevetos.png"
+        alt="Logotipo de Valeria Eventos"
+        width="440"
+        fetchpriority="high"
+      >
+    </a>
+  </header>
+
+  <div class="barrita" aria-hidden="true"></div>
+
+  <!-- CARRUSEL -->
+  <section
+    class="carrusel"
+    aria-label="Galería de fotografías de Valeria Eventos"
+    aria-roledescription="carrusel"
+  >
+    <div class="carrusel-pista">
+
+      <figure class="slide" aria-label="Fotografía 1 de 4">
+        <img src="foto1.jpg" alt="Vista general de Quinta Valeria" fetchpriority="high" decoding="async">
+      </figure>
+
+      <figure class="slide" aria-label="Fotografía 2 de 4">
+        <img src="foto2.jpg" alt="Interior de Salón Petite" loading="lazy" decoding="async">
+      </figure>
+
+      <figure class="slide" aria-label="Fotografía 3 de 4">
+        <img src="foto3.jpg" alt="Montaje de mesas para un evento" loading="lazy" decoding="async">
+      </figure>
+
+      <figure class="slide" aria-label="Fotografía 4 de 4">
+        <img src="foto4.jpg" alt="Decoración de un evento" loading="lazy" decoding="async">
+      </figure>
+
+    </div>
+
+    <button class="flecha flecha-izq" type="button" aria-label="Mostrar fotografía anterior">&#10094;</button>
+    <button class="flecha flecha-der" type="button" aria-label="Mostrar fotografía siguiente">&#10095;</button>
+
+    <div class="puntos" role="group" aria-label="Seleccionar fotografía"></div>
+  </section>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="salones" id="contenido-principal">
+
+    <section
+      class="introduccion aparece"
+      aria-labelledby="titulo-salones"
+      id="salones"
+    >
+      <h2 id="titulo-salones">Descubre nuestros espacios</h2>
+      <div class="linea-dorada" aria-hidden="true"></div>
+
+      <p>
+        En <strong>Valeria Eventos</strong> contamos con espacios diseñados
+        para hacer de cada celebración un momento inolvidable.
+        Conoce nuestras opciones y encuentra el lugar ideal
+        para compartir tus momentos más especiales.
+      </p>
+
+      <span>
+        Selecciona el espacio de tu interés y descubre nuestras instalaciones.
+      </span>
+    </section>
+
+    <a class="cuadro cuadro-grande" href="quinta.html" aria-label="Conocer Quinta Valeria">
+      <span>Quinta Valeria</span>
+    </a>
+
+    <a class="cuadro cuadro-chico" href="salon.html" aria-label="Conocer Salón Petite">
+      <span>Salón Petite</span>
+    </a>
+
+  </main>
+
+  <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+  <a
+    class="flotante"
+    href="https://wa.me/52XXXXXXXXXX?text=Hola%2C%20me%20interesa%20un%20sal%C3%B3n%20de%20Valeria%20Eventos"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contáctanos por WhatsApp"
+  >
+    <img src="whats1.png" alt="" width="50" height="50">
+    <span>Contáctanos ya, haciendo clic aquí</span>
+  </a>
+
+  <!-- FUNCIONES DEL CARRUSEL -->
+  <script>
+    (function () {
+      'use strict';
+
+      var carrusel = document.querySelector('.carrusel');
+      if (!carrusel) return;
+
+      var pista = carrusel.querySelector('.carrusel-pista');
+      var slides = Array.prototype.slice.call(
+        carrusel.querySelectorAll('.slide')
+      );
+
+      var contenedorPuntos = carrusel.querySelector('.puntos');
+      var botonAnterior = carrusel.querySelector('.flecha-izq');
+      var botonSiguiente = carrusel.querySelector('.flecha-der');
+
+      if (!pista || !contenedorPuntos || slides.length === 0) return;
+
+      var total = slides.length;
+      var actual = 0;
+      var temporizador = null;
+      var intervalo = 5000;
+
+      var movimientoReducido = window.matchMedia &&
+        window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      var pausado = false;
+      var puntos = [];
+
+      function mostrar() {
+        pista.style.transform =
+          'translateX(-' + (actual * 100) + '%)';
+
+        puntos.forEach(function (punto, indice) {
+          var seleccionado = indice === actual;
+          punto.classList.toggle('activo', seleccionado);
+          punto.setAttribute(
+            'aria-current',
+            seleccionado ? 'true' : 'false'
+          );
+        });
+      }
+
+      function irA(indice) {
+        actual = (indice + total) % total;
+        mostrar();
+      }
+
+      function detener() {
+        if (temporizador !== null) {
+          window.clearInterval(temporizador);
+          temporizador = null;
+        }
+      }
+
+      function iniciar() {
+        detener();
+
+        if (
+          movimientoReducido ||
+          pausado ||
+          document.hidden ||
+          total < 2
+        ) return;
+
+        temporizador = window.setInterval(function () {
+          irA(actual + 1);
+        }, intervalo);
+      }
+
+      function reiniciar() {
+        iniciar();
+      }
+
+      slides.forEach(function (_, indice) {
+        var punto = document.createElement('button');
+        punto.type = 'button';
+        punto.className = 'punto';
+
+        punto.setAttribute(
+          'aria-label',
+          'Mostrar fotografía ' + (indice + 1) + ' de ' + total
+        );
+
+        punto.addEventListener('click', function () {
+          irA(indice);
+          reiniciar();
+        });
+
+        contenedorPuntos.appendChild(punto);
+        puntos.push(punto);
+      });
+
+      if (botonSiguiente) {
+        botonSiguiente.addEventListener('click', function () {
+          irA(actual + 1);
+          reiniciar();
+        });
+      }
+
+      if (botonAnterior) {
+        botonAnterior.addEventListener('click', function () {
+          irA(actual - 1);
+          reiniciar();
+        });
+      }
+
+      carrusel.addEventListener('mouseenter', function () {
+        pausado = true;
+        detener();
+      });
+
+      carrusel.addEventListener('mouseleave', function () {
+        pausado = false;
+        iniciar();
+      });
+
+      carrusel.addEventListener('focusin', function () {
+        pausado = true;
+        detener();
+      });
+
+      carrusel.addEventListener('focusout', function (evento) {
+        if (!carrusel.contains(evento.relatedTarget)) {
+          pausado = false;
+          iniciar();
+        }
+      });
+
+      var inicioX = null;
+
+      carrusel.addEventListener('touchstart', function (evento) {
+        if (evento.changedTouches.length) {
+          inicioX = evento.changedTouches[0].clientX;
+        }
+      }, { passive: true });
+
+      carrusel.addEventListener('touchend', function (evento) {
+        if (inicioX === null || !evento.changedTouches.length) return;
+
+        var diferencia =
+          evento.changedTouches[0].clientX - inicioX;
+
+        inicioX = null;
+
+        if (Math.abs(diferencia) > 40) {
+          irA(diferencia < 0 ? actual + 1 : actual - 1);
+          reiniciar();
+        }
+      }, { passive: true });
+
+      document.addEventListener('visibilitychange', function () {
+        if (document.hidden) {
+          detener();
+        } else {
+          iniciar();
+        }
+      });
+
+      mostrar();
+      iniciar();
+
+      var elementos = document.querySelectorAll('.aparece');
+
+      if ('IntersectionObserver' in window) {
+        var observador = new IntersectionObserver(function (entradas) {
+          entradas.forEach(function (entrada) {
+            if (entrada.isIntersecting) {
+              entrada.target.classList.add('visible');
+              observador.unobserve(entrada.target);
+            }
+          });
+        }, { threshold: 0.15 });
+
+        elementos.forEach(function (elemento) {
+          observador.observe(elemento);
+        });
+      } else {
+        elementos.forEach(function (elemento) {
+          elemento.classList.add('visible');
+        });
+      }
+
+    })();
+  </script>
+
+</body>
+</html>
